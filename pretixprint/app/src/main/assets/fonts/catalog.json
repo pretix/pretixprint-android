@@ -76,25 +76,6 @@
 			"woff2": "Fira-Sans_v18_bolditalic.woff2"
 		}
 	},
-	"Lato": {
-		"pdf_only": false,
-		"regular": {
-			"truetype": "Lato_v25_regular.ttf",
-			"woff2": "Lato_v25_regular.woff2"
-		},
-		"bold": {
-			"truetype": "Lato_v25_bold.ttf",
-			"woff2": "Lato_v25_bold.woff2"
-		},
-		"italic": {
-			"truetype": "Lato_v25_italic.ttf",
-			"woff2": "Lato_v25_italic.woff2"
-		},
-		"bolditalic": {
-			"truetype": "Lato_v25_bolditalic.ttf",
-			"woff2": "Lato_v25_bolditalic.woff2"
-		}
-	},
 	"Oswald": {
 		"pdf_only": false,
 		"regular": {
@@ -246,36 +227,36 @@
 		"pdf_only": false,
 		"sample": "\u3042\u306a\u305f\u306b\u4f1a\u3048\u3066\u5149\u6804\u3067\u3059\u3002",
 		"regular": {
-			"truetype": "Noto-Sans-JP_v56_regular.ttf",
-			"woff2": "Noto-Sans-JP_v56_regular.woff2"
+			"truetype": "Noto-Sans-JP_v57_regular.ttf",
+			"woff2": "Noto-Sans-JP_v57_regular.woff2"
 		},
 		"bold": {
-			"truetype": "Noto-Sans-JP_v56_bold.ttf",
-			"woff2": "Noto-Sans-JP_v56_bold.woff2"
+			"truetype": "Noto-Sans-JP_v57_bold.ttf",
+			"woff2": "Noto-Sans-JP_v57_bold.woff2"
 		}
 	},
 	"Noto Sans Simplified Chinese": {
 		"pdf_only": false,
 		"sample": "\u771f\u662f\u96be\u4ee5\u7f6e\u4fe1\uff01",
 		"regular": {
-			"truetype": "Noto-Sans-SC_v40_regular.ttf",
-			"woff2": "Noto-Sans-SC_v40_regular.woff2"
+			"truetype": "Noto-Sans-SC_v41_regular.ttf",
+			"woff2": "Noto-Sans-SC_v41_regular.woff2"
 		},
 		"bold": {
-			"truetype": "Noto-Sans-SC_v40_bold.ttf",
-			"woff2": "Noto-Sans-SC_v40_bold.woff2"
+			"truetype": "Noto-Sans-SC_v41_bold.ttf",
+			"woff2": "Noto-Sans-SC_v41_bold.woff2"
 		}
 	},
 	"Noto Sans Traditional Chinese": {
 		"pdf_only": false,
 		"sample": "\u6211\u771f\u6b61\u559c\u4f6e\u4f60\u719f\u4f3c",
 		"regular": {
-			"truetype": "Noto-Sans-TC_v39_regular.ttf",
-			"woff2": "Noto-Sans-TC_v39_regular.woff2"
+			"truetype": "Noto-Sans-TC_v40_regular.ttf",
+			"woff2": "Noto-Sans-TC_v40_regular.woff2"
 		},
 		"bold": {
-			"truetype": "Noto-Sans-TC_v39_bold.ttf",
-			"woff2": "Noto-Sans-TC_v39_bold.woff2"
+			"truetype": "Noto-Sans-TC_v40_bold.ttf",
+			"woff2": "Noto-Sans-TC_v40_bold.woff2"
 		}
 	},
 	"Noto Sans Thai": {
@@ -359,12 +340,12 @@
 	"Noto Sans Georgian": {
 		"pdf_only": true,
 		"regular": {
-			"truetype": "Noto-Sans-Georgian_v48_regular.ttf",
-			"woff2": "Noto-Sans-Georgian_v48_regular.woff2"
+			"truetype": "Noto-Sans-Georgian_v49_regular.ttf",
+			"woff2": "Noto-Sans-Georgian_v49_regular.woff2"
 		},
 		"bold": {
-			"truetype": "Noto-Sans-Georgian_v48_bold.ttf",
-			"woff2": "Noto-Sans-Georgian_v48_bold.woff2"
+			"truetype": "Noto-Sans-Georgian_v49_bold.ttf",
+			"woff2": "Noto-Sans-Georgian_v49_bold.woff2"
 		}
 	},
 	"Noto Sans Gujarati": {
@@ -425,12 +406,12 @@
 	"Noto Sans Korean": {
 		"pdf_only": true,
 		"regular": {
-			"truetype": "Noto-Sans-KR_v39_regular.ttf",
-			"woff2": "Noto-Sans-KR_v39_regular.woff2"
+			"truetype": "Noto-Sans-KR_v40_regular.ttf",
+			"woff2": "Noto-Sans-KR_v40_regular.woff2"
 		},
 		"bold": {
-			"truetype": "Noto-Sans-KR_v39_bold.ttf",
-			"woff2": "Noto-Sans-KR_v39_bold.woff2"
+			"truetype": "Noto-Sans-KR_v40_bold.ttf",
+			"woff2": "Noto-Sans-KR_v40_bold.woff2"
 		}
 	},
 	"Noto Sans Lao": {
