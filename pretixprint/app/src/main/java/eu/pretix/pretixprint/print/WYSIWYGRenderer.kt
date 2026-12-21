@@ -109,6 +109,7 @@ class WYSIWYGRenderer(private val layout: JSONArray, private val order: JSONObje
             registerFontFamily(ctx, "Titillium Upright", "fonts/titillium-%s-webfont.ttf", "regularupright", "boldupright", "boldupright", "regularupright")
             registerFontFamily(ctx, "Titillium Semibold Upright", "fonts/titillium-%s-webfont.ttf", "semiboldupright", "boldupright", "boldupright", "semiboldupright")
             registerFontFamily(ctx, "DejaVu Sans", "fonts/DejaVuSans%s-webfont.ttf", "", "-Bold", "-Oblique", "-BoldOblique")
+            registerFontFamily(ctx, "Lato", "fonts/Lato-%s.ttf", "Regular", "Bold", "Oblique", "BoldOblique")
 
             val cat_json = ctx.assets.open("fonts/catalog.json").bufferedReader().use { it.readText() }
             val cat = JSONObject(cat_json)
